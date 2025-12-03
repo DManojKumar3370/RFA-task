@@ -1,0 +1,12 @@
+# Python Cache (Do not commit these)
+__pycache__/
+*.pyc
+
+# IDE & System Files (Do not commit these)
+.vscode/
+.idea/
+.DS_Store
+
+# Generated Data (Optional - usually we ignore outputs)
+encrypted_seed.txt
+decrypted_seed.txt
